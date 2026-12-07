@@ -12,11 +12,11 @@ I'm Yasin from Turkey. I'm,
 
 ### 🧾 Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#8429](https://github.com/kedacore/keda/pull/8429#issuecomment-7487901751) in [kedacore/keda](https://github.com/kedacore/keda)
-2. ❗ Opened issue [#18274](https://github.com/gvisor/gvisor/issues/18274) in [gvisor/gvisor](https://github.com/gvisor/gvisor)
-3. 💪 Opened PR [#8429](https://github.com/kedacore/keda/pull/8429) in [kedacore/keda](https://github.com/kedacore/keda)
-4. ❗ Opened issue [#8427](https://github.com/kedacore/keda/issues/8427) in [kedacore/keda](https://github.com/kedacore/keda)
-5. ❗ Opened issue [#18039](https://github.com/gvisor/gvisor/issues/18039) in [gvisor/gvisor](https://github.com/gvisor/gvisor)
+1. 🗣 Commented on [#8429](https://github.com/kedacore/keda/pull/8429#issuecomment-7492969079) in [kedacore/keda](https://github.com/kedacore/keda)
+2. 🗣 Commented on [#8429](https://github.com/kedacore/keda/pull/8429#issuecomment-7487901751) in [kedacore/keda](https://github.com/kedacore/keda)
+3. ❗ Opened issue [#18274](https://github.com/gvisor/gvisor/issues/18274) in [gvisor/gvisor](https://github.com/gvisor/gvisor)
+4. 💪 Opened PR [#8429](https://github.com/kedacore/keda/pull/8429) in [kedacore/keda](https://github.com/kedacore/keda)
+5. ❗ Opened issue [#8427](https://github.com/kedacore/keda/issues/8427) in [kedacore/keda](https://github.com/kedacore/keda)
 <!--END_SECTION:activity-->
 
 ### ⚡ Stats
