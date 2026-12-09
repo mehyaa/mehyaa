@@ -12,10 +12,10 @@ I'm Yasin from Turkey. I'm,
 
 ### 🧾 Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#28](https://github.com/crewfactory-ai/team-tasks/pull/28#issuecomment-7558047440) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
-2. ℹ️ Labeled issue [#32](https://github.com/crewfactory-ai/team-tasks/issues/32) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
-3. ℹ️ Labeled issue [#32](https://github.com/crewfactory-ai/team-tasks/issues/32) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
-4. ℹ️ Labeled issue [#32](https://github.com/crewfactory-ai/team-tasks/issues/32) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+1. ❗ Opened issue [#32](https://github.com/crewfactory-ai/team-tasks/issues/32) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+2. ❗ Opened issue [#30](https://github.com/crewfactory-ai/team-tasks/issues/30) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+3. ❗ Opened issue [#29](https://github.com/crewfactory-ai/team-tasks/issues/29) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+4. 🗣 Commented on [#28](https://github.com/crewfactory-ai/team-tasks/pull/28#issuecomment-7558047440) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
 5. ℹ️ Labeled issue [#32](https://github.com/crewfactory-ai/team-tasks/issues/32) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
 <!--END_SECTION:activity-->
 
