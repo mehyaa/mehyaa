@@ -12,11 +12,11 @@ I'm Yasin from Turkey. I'm,
 
 ### 🧾 Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#59](https://github.com/mehyaa/Convey/pull/59#issuecomment-7519992300) in [mehyaa/Convey](https://github.com/mehyaa/Convey)
-2. 🎉 Merged PR [#62](https://github.com/mehyaa/Convey/pull/62) in [mehyaa/Convey](https://github.com/mehyaa/Convey)
-3. 💪 Opened PR [#62](https://github.com/mehyaa/Convey/pull/62) in [mehyaa/Convey](https://github.com/mehyaa/Convey)
-4. 🗣 Commented on [#59](https://github.com/mehyaa/Convey/pull/59#issuecomment-7516985452) in [mehyaa/Convey](https://github.com/mehyaa/Convey)
-5. 🎉 Merged PR [#61](https://github.com/mehyaa/Convey/pull/61) in [mehyaa/Convey](https://github.com/mehyaa/Convey)
+1. ❗ Opened issue [#6](https://github.com/crewfactory-ai/team-tasks/issues/6) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+2. ❗ Opened issue [#2](https://github.com/crewfactory-ai/team-tasks/issues/2) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+3. ℹ️ Unlabeled issue [#1](https://github.com/crewfactory-ai/team-tasks/issues/1) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+4. ℹ️ Unlabeled issue [#2](https://github.com/crewfactory-ai/team-tasks/issues/2) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+5. ℹ️ Labeled issue [#8](https://github.com/crewfactory-ai/team-tasks/issues/8) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
 <!--END_SECTION:activity-->
 
 ### ⚡ Stats
