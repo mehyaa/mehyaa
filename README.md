@@ -12,11 +12,11 @@ I'm Yasin from Turkey. I'm,
 
 ### 🧾 Recent Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#75](https://github.com/crewfactory-ai/team-tasks/issues/75) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
-2. ℹ️ Labeled issue [#75](https://github.com/crewfactory-ai/team-tasks/issues/75) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
-3. ℹ️ Labeled issue [#75](https://github.com/crewfactory-ai/team-tasks/issues/75) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
-4. ℹ️ Labeled issue [#75](https://github.com/crewfactory-ai/team-tasks/issues/75) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
-5. ❗ Opened issue [#75](https://github.com/crewfactory-ai/team-tasks/issues/75) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+1. ℹ️ Labeled issue [#84](https://github.com/crewfactory-ai/team-tasks/issues/84) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+2. ℹ️ Labeled issue [#84](https://github.com/crewfactory-ai/team-tasks/issues/84) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+3. ℹ️ Labeled issue [#84](https://github.com/crewfactory-ai/team-tasks/issues/84) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+4. ℹ️ Labeled issue [#84](https://github.com/crewfactory-ai/team-tasks/issues/84) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
+5. ❗ Opened issue [#84](https://github.com/crewfactory-ai/team-tasks/issues/84) in [crewfactory-ai/team-tasks](https://github.com/crewfactory-ai/team-tasks)
 <!--END_SECTION:activity-->
 
 ### ⚡ Stats
