@@ -12,11 +12,11 @@ I'm Yasin from Turkey. I'm,
 
 ### 🧾 Recent Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#189](https://github.com/crewfactory-ai/invoice-api/issues/189) in [crewfactory-ai/invoice-api](https://github.com/crewfactory-ai/invoice-api)
-2. ❗ Opened issue [#188](https://github.com/crewfactory-ai/invoice-api/issues/188) in [crewfactory-ai/invoice-api](https://github.com/crewfactory-ai/invoice-api)
-3. ❗ Opened issue [#187](https://github.com/crewfactory-ai/invoice-api/issues/187) in [crewfactory-ai/invoice-api](https://github.com/crewfactory-ai/invoice-api)
-4. ❗ Opened issue [#186](https://github.com/crewfactory-ai/invoice-api/issues/186) in [crewfactory-ai/invoice-api](https://github.com/crewfactory-ai/invoice-api)
-5. ❗ Opened issue [#185](https://github.com/crewfactory-ai/invoice-api/issues/185) in [crewfactory-ai/invoice-api](https://github.com/crewfactory-ai/invoice-api)
+1. ❗ Opened issue [#38](https://github.com/mehyaa/claude-telegram/issues/38) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+2. ❗ Opened issue [#40](https://github.com/mehyaa/claude-telegram/issues/40) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+3. ❗ Opened issue [#37](https://github.com/mehyaa/claude-telegram/issues/37) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+4. ❗ Opened issue [#35](https://github.com/mehyaa/claude-telegram/issues/35) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+5. ℹ️ Labeled issue [#40](https://github.com/mehyaa/claude-telegram/issues/40) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
 <!--END_SECTION:activity-->
 
 ### ⚡ Stats
