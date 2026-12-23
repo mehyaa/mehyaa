@@ -12,11 +12,11 @@ I'm Yasin from Turkey. I'm,
 
 ### 🧾 Recent Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#38](https://github.com/mehyaa/claude-telegram/issues/38) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
-2. ❗ Opened issue [#40](https://github.com/mehyaa/claude-telegram/issues/40) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
-3. ❗ Opened issue [#37](https://github.com/mehyaa/claude-telegram/issues/37) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
-4. ❗ Opened issue [#35](https://github.com/mehyaa/claude-telegram/issues/35) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
-5. ℹ️ Labeled issue [#40](https://github.com/mehyaa/claude-telegram/issues/40) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+1. 🔒 Closed issue [#24](https://github.com/mehyaa/claude-telegram/issues/24) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+2. 🎉 Merged PR [#42](https://github.com/mehyaa/claude-telegram/pull/42) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+3. 💪 Opened PR [#42](https://github.com/mehyaa/claude-telegram/pull/42) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+4. 🗣 Commented on [#9](https://github.com/mehyaa/claude-telegram/issues/9#issuecomment-7971777908) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
+5. 🔒 Closed issue [#9](https://github.com/mehyaa/claude-telegram/issues/9) in [mehyaa/claude-telegram](https://github.com/mehyaa/claude-telegram)
 <!--END_SECTION:activity-->
 
 ### ⚡ Stats
